@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sup, I'm LuckyHoney49 🌊
 
-<!--
-**LuckyHoney49/LuckyHoney49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer · learning Portuguese & Hebrew
 
-Here are some ideas to get you started:
+**Daily drivers:** Perl, HTML & CSS, Python & SQL, C++ & Python, Bash
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I have rewritten this README more than once.
+
+### A few things about me
+
+- 🔭 Currently building a weekend experiment
+- 🌱 Learning Romanian and French
+- 💬 Ask me about distributed systems
